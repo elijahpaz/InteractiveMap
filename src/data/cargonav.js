@@ -26,74 +26,50 @@ export const CARGONAV = {
   "source": "https://core-api.port-scih.com/v1/charts/average-terminal-gate-turn-time",
   "publisher": "Port of Long Beach — CargoNav Operations Dashboard",
   "dashboard": "https://dashboard.cargonav.polb.com/",
-  "capturedAt": "2026-12-04T22:18:45Z",
+  "capturedAt": "2026-12-08T03:58:48Z",
   "turnTime": {
-    "asOf": "2026-11-22T00:00:00.000Z",
+    "asOf": "2026-11-29T00:00:00.000Z",
     "unit": "minutes",
     "meaning": "Average time a truck spends inside the terminal gate, measured by the port. Day and night shifts reported separately.",
     "byTerminal": {
       "T-SSA-A": {
-        "dayMinutes": 43,
+        "dayMinutes": 40,
         "nightMinutes": 31
       },
       "T-SSA-C": {
         "dayMinutes": 28,
-        "nightMinutes": 27
+        "nightMinutes": 25
       },
       "T-LBCT": {
-        "dayMinutes": 42,
-        "nightMinutes": 54
+        "dayMinutes": 78,
+        "nightMinutes": 96
       },
       "T-ITS": {
-        "dayMinutes": 63,
-        "nightMinutes": 60
+        "dayMinutes": 49,
+        "nightMinutes": 57
       },
       "T-PCT": {
-        "dayMinutes": 61,
-        "nightMinutes": 54
+        "dayMinutes": 67,
+        "nightMinutes": 68
       },
       "T-TTI": {
-        "dayMinutes": 57,
-        "nightMinutes": 65
+        "dayMinutes": 56,
+        "nightMinutes": 62
       }
     }
   },
-  "vesselsAtBerth": 10,
+  "vesselsAtBerth": 13,
   "importDwell": {
-    "date": "2026-12-03T00:00:00.000Z",
-    "d0to3": 19402,
-    "d4to8": 11293,
-    "d9to12": 4895,
-    "d13plus": 5424
+    "date": "2026-12-06T00:00:00.000Z",
+    "d0to3": 22981,
+    "d4to8": 8018,
+    "d9to12": 3378,
+    "d13plus": 6762
   },
   "truckFlow": {
     "unit": "gate transactions",
     "meaning": "Truck moves through Long Beach gates per day, counted by the port. Complex-wide, not per terminal.",
     "days": [
-      {
-        "date": "2026-11-27",
-        "loadedIn": 883,
-        "loadedOut": 2866,
-        "emptyIn": 2206,
-        "emptyOut": 151,
-        "total": 6106
-      },
-      {
-        "date": "2026-11-28",
-        "loadedIn": 57,
-        "loadedOut": 1195,
-        "emptyIn": 569,
-        "emptyOut": 71,
-        "total": 1892
-      },
-      {
-        "date": "2026-11-29",
-        "loadedIn": 856,
-        "loadedOut": 353,
-        "emptyIn": 52,
-        "emptyOut": 37,
-        "total": 1298
-      },
       {
         "date": "2026-11-30",
         "loadedIn": 1369,
@@ -125,6 +101,30 @@ export const CARGONAV = {
         "emptyIn": 4774,
         "emptyOut": 223,
         "total": 10062
+      },
+      {
+        "date": "2026-12-04",
+        "loadedIn": 1116,
+        "loadedOut": 3154,
+        "emptyIn": 4247,
+        "emptyOut": 140,
+        "total": 8657
+      },
+      {
+        "date": "2026-12-05",
+        "loadedIn": 7,
+        "loadedOut": 1141,
+        "emptyIn": 1394,
+        "emptyOut": 36,
+        "total": 2578
+      },
+      {
+        "date": "2026-12-06",
+        "loadedIn": 992,
+        "loadedOut": 636,
+        "emptyIn": 494,
+        "emptyOut": 0,
+        "total": 2122
       }
     ]
   }

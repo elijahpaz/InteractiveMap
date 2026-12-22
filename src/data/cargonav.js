@@ -26,9 +26,9 @@ export const CARGONAV = {
   "source": "https://core-api.port-scih.com/v1/charts/average-terminal-gate-turn-time",
   "publisher": "Port of Long Beach — CargoNav Operations Dashboard",
   "dashboard": "https://dashboard.cargonav.polb.com/",
-  "capturedAt": "2026-12-21T22:22:27Z",
+  "capturedAt": "2026-12-22T20:40:25Z",
   "turnTime": {
-    "asOf": "2026-12-13T00:00:00.000Z",
+    "asOf": "2026-12-20T00:00:00.000Z",
     "unit": "minutes",
     "meaning": "Average time a truck spends inside the terminal gate, measured by the port. Day and night shifts reported separately.",
     "byTerminal": {
@@ -58,26 +58,18 @@ export const CARGONAV = {
       }
     }
   },
-  "vesselsAtBerth": 13,
+  "vesselsAtBerth": 11,
   "importDwell": {
-    "date": "2026-12-20T00:00:00.000Z",
-    "d0to3": 26377,
-    "d4to8": 8060,
-    "d9to12": 3718,
-    "d13plus": 6606
+    "date": "2026-12-21T00:00:00.000Z",
+    "d0to3": 28049,
+    "d4to8": 11887,
+    "d9to12": 3830,
+    "d13plus": 6839
   },
   "truckFlow": {
     "unit": "gate transactions",
     "meaning": "Truck moves through Long Beach gates per day, counted by the port. Complex-wide, not per terminal.",
     "days": [
-      {
-        "date": "2026-12-14",
-        "loadedIn": 1138,
-        "loadedOut": 4758,
-        "emptyIn": 5614,
-        "emptyOut": 276,
-        "total": 11786
-      },
       {
         "date": "2026-12-15",
         "loadedIn": 1306,
@@ -125,6 +117,14 @@ export const CARGONAV = {
         "emptyIn": 682,
         "emptyOut": 41,
         "total": 1496
+      },
+      {
+        "date": "2026-12-21",
+        "loadedIn": 2078,
+        "loadedOut": 4326,
+        "emptyIn": 5106,
+        "emptyOut": 238,
+        "total": 11748
       }
     ]
   }

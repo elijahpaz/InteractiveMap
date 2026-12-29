@@ -26,7 +26,7 @@ export const CARGONAV = {
   "source": "https://core-api.port-scih.com/v1/charts/average-terminal-gate-turn-time",
   "publisher": "Port of Long Beach — CargoNav Operations Dashboard",
   "dashboard": "https://dashboard.cargonav.polb.com/",
-  "capturedAt": "2026-12-25T20:23:59Z",
+  "capturedAt": "2026-12-29T00:03:21Z",
   "turnTime": {
     "asOf": "2026-12-20T00:00:00.000Z",
     "unit": "minutes",
@@ -58,42 +58,18 @@ export const CARGONAV = {
       }
     }
   },
-  "vesselsAtBerth": 8,
+  "vesselsAtBerth": 11,
   "importDwell": {
-    "date": "2026-12-24T00:00:00.000Z",
-    "d0to3": 13050,
-    "d4to8": 10649,
-    "d9to12": 2157,
-    "d13plus": 7112
+    "date": "2026-12-27T00:00:00.000Z",
+    "d0to3": 9246,
+    "d4to8": 12017,
+    "d9to12": 5440,
+    "d13plus": 7671
   },
   "truckFlow": {
     "unit": "gate transactions",
     "meaning": "Truck moves through Long Beach gates per day, counted by the port. Complex-wide, not per terminal.",
     "days": [
-      {
-        "date": "2026-12-18",
-        "loadedIn": 1177,
-        "loadedOut": 3847,
-        "emptyIn": 4755,
-        "emptyOut": 287,
-        "total": 10066
-      },
-      {
-        "date": "2026-12-19",
-        "loadedIn": 137,
-        "loadedOut": 1446,
-        "emptyIn": 1484,
-        "emptyOut": 121,
-        "total": 3188
-      },
-      {
-        "date": "2026-12-20",
-        "loadedIn": 52,
-        "loadedOut": 721,
-        "emptyIn": 682,
-        "emptyOut": 41,
-        "total": 1496
-      },
       {
         "date": "2026-12-21",
         "loadedIn": 2078,
@@ -125,6 +101,30 @@ export const CARGONAV = {
         "emptyIn": 1794,
         "emptyOut": 67,
         "total": 3572
+      },
+      {
+        "date": "2026-12-25",
+        "loadedIn": 0,
+        "loadedOut": 0,
+        "emptyIn": 0,
+        "emptyOut": 0,
+        "total": 0
+      },
+      {
+        "date": "2026-12-26",
+        "loadedIn": 56,
+        "loadedOut": 743,
+        "emptyIn": 791,
+        "emptyOut": 38,
+        "total": 1628
+      },
+      {
+        "date": "2026-12-27",
+        "loadedIn": 11,
+        "loadedOut": 277,
+        "emptyIn": 426,
+        "emptyOut": 8,
+        "total": 722
       }
     ]
   }
